@@ -6,6 +6,7 @@ I am a big fan of mods. At some point the existing ones no longer matched the id
 
 | Mod | What it adds |
 |---|---|
-| [Notifier](https://github.com/martincodes-transport-fever-2-mods/tpf2-notifier) | One place for messages from mods, with a jump to the place concerned |
+| [Notification Center](https://github.com/martincodes-transport-fever-2-mods/tpf2-notifier) | One place for messages from mods, with a jump to the place concerned |
+| [Only One Driver](https://github.com/martincodes-transport-fever-2-mods/tpf2-only-one-driver) | Coupled railcars show a driver only at the head of the train |
 
 More mods are in the works, like the workers' car park in the picture.
